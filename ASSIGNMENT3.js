@@ -5,8 +5,8 @@ const app = express();
 app.use(express.json());
 
 let students = [
-    { id: "1", name: "Rahul", age: 20 },
-    { id: "2", name: "Aman", age: 21 }
+    { id: "1", name: "dev", course: Btech },
+    { id: "2", name: "geetu", course: BCA }
 ];
 
 app.get("/students", (req, res) => {
